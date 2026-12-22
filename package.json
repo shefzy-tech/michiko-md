@@ -34,7 +34,7 @@
     "form-data": "^4.0.0",
     "youtubei.js": "latest",
     "googlevideo": "latest",
-    "bgutils-js": "^3.1.0",
+    "bgutils-js": "^4.0.3",
     "jsdom": "latest",
     "nodemailer": "^6.9.16"
   },
