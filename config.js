@@ -1,1 +1,79 @@
-const a0_0x3d29c4=a0_0x40bd;(function(_0x9581e2,_0xde1022){const _0x414150=a0_0x40bd,_0x49ea6b=_0x9581e2();while(!![]){try{const _0x1dabd9=-parseInt(_0x414150(0x19b))/0x1+-parseInt(_0x414150(0x16e))/0x2*(-parseInt(_0x414150(0x179))/0x3)+-parseInt(_0x414150(0x18e))/0x4*(parseInt(_0x414150(0x192))/0x5)+parseInt(_0x414150(0x188))/0x6*(parseInt(_0x414150(0x16f))/0x7)+parseInt(_0x414150(0x16a))/0x8+-parseInt(_0x414150(0x185))/0x9*(-parseInt(_0x414150(0x197))/0xa)+parseInt(_0x414150(0x165))/0xb*(-parseInt(_0x414150(0x177))/0xc);if(_0x1dabd9===_0xde1022)break;else _0x49ea6b['push'](_0x49ea6b['shift']());}catch(_0x4bfd90){_0x49ea6b['push'](_0x49ea6b['shift']());}}}(a0_0x1272,0x46c1b));const chalk=require(a0_0x3d29c4(0x17d)),dotenv=require(a0_0x3d29c4(0x174)),moment=require(a0_0x3d29c4(0x178));function a0_0x1272(){const _0x3d38dd=['mY4WlJa','yZe2mZvIndbHmMnHotjLzdGYmJjKytC4nJi5zwzLmMe','mKL5teTYsG','mte5r1nyvKXK','Ahr0Chm6lY9JAgf0lNDOyxrZyxbWlMnVBs9fohLZveTpDJfWnKqWAKnTuhfOCgrzp3m9y2WMCd1HjMLHBt0YlgH0DhbZoI8Vy2HHDc53Agf0C2fWCc5JB20VrfnmDK5Um0DjsvPbzw0ZBdHrvvaXmJ9ZpwnSjNa9yszPyw09mG','quL6yvn5rdzrEhCXDhnsts1yttH4Bw1wqLfFBZrguffOn0q2nLPz','zM9YBwf0','z3jLzw4','zg90zw52','quL6yvn5q0iYrtDxAdjgrLm5uNrum2y3q3rxEMDrwgi0ne9swKHr','zxHWB3j0CW','mJy0oteWoffUBKTUvG','Bw9Tzw50lxrPBwv6B25L','nJeXoteZzu5quejZ','wvLzws1nts1ercbisdPTBtPZCW','quL6yvn5qxLPBwT1wvfzrL9gwfzbtgv4uhvhuwn0vvDsvvjKq1Lr','odDMyJrKodeWnZDLodeZmwjIm2jIngq5ytqYotzJmdG','y2HHBgS','EwvSBg93','qwzYAwnHl0XHz29Z','mtvKmMvHnMqWzgmXzdq3nMvMyMnHm2vIytjIowjIzMi','txiGu2HLzNP5','yJm4zdG2ndm5mJu5ngiXngfImda1zJDImMuZnJa1mMu','yMX1zq','z3nRx29yBe9hB2vmt3CYvKjNA0rbmtzbv0DKEwiZrLLowuzouJbRmeLPvwWXy1LWutLIv0L0qwm','mtm1rwrOCeXc','Dg9vChbLCKnHC2u','y29Uy2f0','nZyWntz0uxLoreW','Bg9N','tuLdseLltYbct1qGsu5dlG','odCWmZG1ndK3mdPbquHymJnLmgj1BgDjng5Umwq1q1y5DMfrExLPmgSXDZLytq','uhrLCM9Kywn0EwW','D2HPDgu','mta1mLDQDvDnza','ChvIxZKXntzHzdqWmtq3mZq2zwm4ytKZzwm3nwm1ztaZmtC0','rwPIvvP6BLjHDLzPvLbdou1ntvGXugHY','xsbB','nJi2mhz1DvHtDa','y29UzMLN','ote5ntLHndy0nZDLmgzMoteXodDMztq4nJy5nwqYn2y','BwLJAgLRB19ZzxnZAw9U','odC2otm5mtq1mG','mtCXndGWq2vqDLrd','quL6yvn5qNe5ALj5q0zPqumZn2TwDgO0odDRseyWogTTwg0XsdLn','mJm0otaYodCXmtq2mq','BwfNzw50yq','mJeZotq3sfjkz21t','DgDWx3yXxZDXvJLkwez2q3D2nhbssuH5uY1Nofq4t3LvBhPLrM5Iov9zANDnDvjQqta','y29SB3jZ','mtfVvLD6Bxa','y2u2yZC2yZq','CMvK','C3rYAw5NAwz5','AwrLBNrPzNKTzxuTD2vZDc0XlMfJCMnSB3vKlMnVBq','mZaXnJK0nerMteHdqq','twLJAgLRBYbnra'];a0_0x1272=function(){return _0x3d38dd;};return a0_0x1272();}function a0_0x40bd(_0x223ba4,_0x18872b){_0x223ba4=_0x223ba4-0x165;const _0x1272aa=a0_0x1272();let _0x40bd0f=_0x1272aa[_0x223ba4];if(a0_0x40bd['tQojvB']===undefined){var _0x3fcb4d=function(_0x23314e){const _0x1c724f='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x1c39b0='',_0x21bcdb='';for(let _0x41e634=0x0,_0x284fc6,_0x19a0c0,_0x586512=0x0;_0x19a0c0=_0x23314e['charAt'](_0x586512++);~_0x19a0c0&&(_0x284fc6=_0x41e634%0x4?_0x284fc6*0x40+_0x19a0c0:_0x19a0c0,_0x41e634++%0x4)?_0x1c39b0+=String['fromCharCode'](0xff&_0x284fc6>>(-0x2*_0x41e634&0x6)):0x0){_0x19a0c0=_0x1c724f['indexOf'](_0x19a0c0);}for(let _0x141f18=0x0,_0x1e1706=_0x1c39b0['length'];_0x141f18<_0x1e1706;_0x141f18++){_0x21bcdb+='%'+('00'+_0x1c39b0['charCodeAt'](_0x141f18)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x21bcdb);};a0_0x40bd['KjjCrn']=_0x3fcb4d,a0_0x40bd['usTSuj']={},a0_0x40bd['tQojvB']=!![];}const _0x6957fe=_0x1272aa[0x0];a0_0x40bd['eJMtWz']!==_0x6957fe&&(a0_0x40bd['usTSuj']={},a0_0x40bd['eJMtWz']=_0x6957fe);const _0x2419c3=a0_0x40bd['usTSuj'][_0x223ba4];return _0x2419c3===undefined?(_0x40bd0f=a0_0x40bd['KjjCrn'](_0x40bd0f),a0_0x40bd['usTSuj'][_0x223ba4]=_0x40bd0f):_0x40bd0f=_0x2419c3,_0x40bd0f;}dotenv[a0_0x3d29c4(0x193)]();const config={'botName':process.env.BOT_NAME||a0_0x3d29c4(0x16b),'botOwner':process.env.BOT_OWNER_NUMBER||a0_0x3d29c4(0x199),'SESSION_NAME':a0_0x3d29c4(0x195),'SESSION_ID':process.env.SESSION_ID||'','botOwnerNumber':'2349028711461','botVersion':a0_0x3d29c4(0x16c),'productBrand':'ᴘʀᴏᴅᴜᴄᴛ\x20ᴏꜰ\x20ᴍɪᴄʜɪᴋᴏ\x20ɪɴᴄ','acrcloudKey':a0_0x3d29c4(0x17c),'acrcloudSecret':'zlrmO8NaEaM60g1SL5xN13JcvXnKHIY5LXageOxV','acrcloudHost':a0_0x3d29c4(0x169),'michikoGroqApiKey':a0_0x3d29c4(0x184),'michikoMistralApiKey':'WobLJIUXpTSDjOx6emRq8ZlusOAmq39M','michikoSerperApiKey':'48632d15f3fb972c9052c043cee1416c7d73c6f1','tmdbApiKey':a0_0x3d29c4(0x180),'tenorApiKey':a0_0x3d29c4(0x17b),'OwnerId':a0_0x3d29c4(0x196),'stickerPackname':a0_0x3d29c4(0x18a),'stickerAuthor':a0_0x3d29c4(0x181),'telegramBotToken':a0_0x3d29c4(0x18b),'imgbbApiKey':a0_0x3d29c4(0x194),'timezone':a0_0x3d29c4(0x17f),'autoJoinGroup':!![],'autoJoinChannel':!![],'groupInviteLink':a0_0x3d29c4(0x170),'channelJid':'120363424622834872@newsletter,120363413353874837@newsletter','devNumber':a0_0x3d29c4(0x199),'removeBgApiKey':a0_0x3d29c4(0x190),'hostName':a0_0x3d29c4(0x18c),'weatherApiKey':a0_0x3d29c4(0x16d),'omdbApiKey':a0_0x3d29c4(0x166),'pixabayApiKey':'55409910-486de7449dc028f4cfd2586ff','auddApiKey':'ce5916b0bd8de7ef25ccf1a20e44103b','googleApiKey':a0_0x3d29c4(0x175),'geminiApiKey':a0_0x3d29c4(0x171),'deepseekApiKey':'sk-15b6094cf1184c28a8c9624148a61b67','groqApiKey':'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','togetherApiKey':a0_0x3d29c4(0x19c),'youtubeApiKey':a0_0x3d29c4(0x198),'footballApiKey':a0_0x3d29c4(0x182),'newsdataApiKey':a0_0x3d29c4(0x18f),'sessionName':process.env.SESSION_NAME||a0_0x3d29c4(0x195),'colors':{'success':chalk[a0_0x3d29c4(0x173)],'error':chalk[a0_0x3d29c4(0x167)],'info':chalk[a0_0x3d29c4(0x183)],'warning':chalk[a0_0x3d29c4(0x17e)],'debug':chalk[a0_0x3d29c4(0x19a)]},'logger':(_0x21bcdb,_0x41e634,_0x284fc6=null)=>{const _0x14e8fd=a0_0x3d29c4,_0x19a0c0=moment()['tz'](config['timezone'])[_0x14e8fd(0x172)](_0x14e8fd(0x17a)),_0x586512=config[_0x14e8fd(0x19d)][_0x21bcdb]||chalk[_0x14e8fd(0x18d)];console['log'](_0x586512('['[_0x14e8fd(0x187)](_0x19a0c0,_0x14e8fd(0x191))[_0x14e8fd(0x187)](_0x21bcdb[_0x14e8fd(0x186)](),']')),chalk['white'](_0x41e634)),_0x284fc6&&console[_0x14e8fd(0x189)](chalk['gray'](JSON[_0x14e8fd(0x168)](_0x284fc6,null,0x2)));}};module[a0_0x3d29c4(0x176)]=config;
+const chalk = require('chalk');
+const dotenv = require('dotenv');
+const moment = require('moment-timezone');
+
+dotenv.config();
+
+const config = {
+botName: process.env.BOT_NAME || 'Michiko MD',
+botOwner: process.env.BOT_OWNER_NUMBER || '2349028711461',
+SESSION_NAME : 'michiko_session',
+SESSION_ID: process.env.SESSION_ID || '',// ← add session id this line
+botOwnerNumber: '2349028711461',  // Your WhatsApp number 
+botVersion: '3.1.0',
+productBrand: 'ᴘʀᴏᴅᴜᴄᴛ ᴏꜰ ᴍɪᴄʜɪᴋᴏ ɪɴᴄ',
+acrcloudKey: "87fb4d81077e8131bb3bb4d9a4296c08",
+acrcloudSecret: "zlrmO8NaEaM60g1SL5xN13JcvXnKHIY5LXageOxV",
+acrcloudHost: 'identify-eu-west-1.acrcloud.com',
+michikoGroqApiKey: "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",
+michikoMistralApiKey: "WobLJIUXpTSDjOx6emRq8ZlusOAmq39M",
+michikoSerperApiKey: "48632d15f3fb972c9052c043cee1416c7d73c6f1",
+tmdbApiKey: "15d2ea6d0dc1d476efbca3eba2b9bbfb",
+tenorApiKey: "AIzaSyAyimkuYQYF_FXVALexPuGQctUWRURdCYQ",
+OwnerId : '8769391452',
+stickerPackname: 'MICHIKO BOT INC.',
+stickerAuthor: 'Mr Shefzy',
+telegramBotToken: "8703854970:AAHX23e0bulgI4nn1d5CV9vaQyyi0k1w9XM",
+imgbbApiKey: "91959a46477e0ff91187fe486695d27f", //  api.imgbb.com
+    // Timezone
+    timezone: 'Africa/Lagos', 
+    
+    // Group & Channel Settings
+    autoJoinGroup: true, 
+    autoJoinChannel: true,
+    groupInviteLink: 'https://chat.whatsapp.com/EmyhBml7pRcK9COyHk2Dfg?s=cl&p=a&ilr=0&amv=1',
+    channelJid: '120363424622834872@newsletter,120363407753743091@newsletter',
+devNumber: '2349028711461',   
+removeBgApiKey: "EjbUZznRavViVPC9MMMX1Phr",  
+hostName: 'Pterodactyl',       
+weatherApiKey: "c1635b40a2ca92ed8222da78629efe2a",  // openweathermap.org
+omdbApiKey: "ce6c76c4",               // omdbapi.com
+pixabayApiKey: "55409910-486de7449dc028f4cfd2586ff",  // pixabay.com/api
+auddApiKey: "ce5916b0bd8de7ef25ccf1a20e44103b", // audd.io
+googleApiKey: "AIzaSyCB2E7Wh2FFS9RtT3f7CtWzgQXb44ORZHQ",           // console.developers.google.com
+geminiApiKey: "AIzaSyD6Qxw1tsRM-XM8xmmVBQ_o4FPQh7D66ZY",      // aistudio.google.com — FREE
+deepseekApiKey: "sk-15b6094cf1184c28a8c9624148a61b67",    // platform.deepseek.com — very cheap
+groqApiKey: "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",        // console.groq.com — FREE (fastest)
+togetherApiKey: "tgp_v1_7qV9JXFvCwv4pRIHyS-g8T8OyUlzeFnb9_YjwMuRjA0",    // api.together.xyz — FREE tier
+youtubeApiKey: "AIzaSyBq9jRyCFiAC37kVtj487kHF08kmXm1H9M",     // for ytsearch (optional)
+footballApiKey: "b38d864392594b14ab005f7b2e36052e",    // football-data.org (optional)
+newsdataApiKey: "pub_9156ad40147346ec8a93ec75c5e03174",    // newsdata.io (optional)
+    // Session
+    sessionName: process.env.SESSION_NAME || 'michiko_session',
+    
+// Console Colors
+    colors: {
+        success: chalk.green,
+        error: chalk.red, 
+        info: chalk.blue, 
+        warning: chalk.yellow,
+        debug: chalk.magenta
+    },
+    
+    // Logger Function
+    logger: (type, message, data = null) => {
+        const timestamp = moment().tz(config.timezone).format('YYYY-MM-DD HH:mm:ss');
+        const color = config.colors[type] || chalk.white;
+        
+        console.log(
+            color(`[${timestamp}] [${type.toUpperCase()}]`),
+            chalk.white(message)
+        );
+        
+        if (data) {
+            console.log(chalk.gray(JSON.stringify(data, null, 2)));
+        }
+    }
+};
+
+module.exports = config;

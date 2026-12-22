@@ -8,7 +8,7 @@
     "dev": "nodemon index.js"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "@whiskeysockets/baileys": "7.0.0-rc14",
     "whatsapp-rust-bridge": "^0.5.4",
     "@vreden/youtube_scraper": "^1.2.9",
     "qrcode-terminal": "^0.12.0",
@@ -31,7 +31,12 @@
     "ytdl-core": "^4.11.5",
     "node-fetch": "^2.7.0",
     "fs-extra": "^11.1.1",
-    "form-data": "^4.0.0"
+    "form-data": "^4.0.0",
+    "youtubei.js": "latest",
+    "googlevideo": "latest",
+    "bgutils-js": "^3.1.0",
+    "jsdom": "latest",
+    "nodemailer": "^6.9.16"
   },
   "devDependencies": {
     "nodemon": "^3.0.1"
