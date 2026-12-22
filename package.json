@@ -35,13 +35,15 @@
     "youtubei.js": "latest",
     "googlevideo": "latest",
     "bgutils-js": "^4.0.3",
-    "jsdom": "latest",
-    "nodemailer": "^6.9.16"
+    "jsdom": "latest"
   },
   "devDependencies": {
     "nodemon": "^3.0.1"
   },
   "optionalDependencies": {
     "social-dl": "1.3.6"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

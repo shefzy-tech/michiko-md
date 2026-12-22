@@ -1,0 +1,42 @@
+{
+  "name": "Michiko MD",
+  "description": "Michiko MD: a fast single-user WhatsApp assistant built with Node.js. Group tools, games, AI chat, media and sticker tools, automatic reconnect.",
+  "repository": "https://github.com/shefzy-tech/michiko-md",
+  "keywords": ["whatsapp", "bot", "nodejs", "baileys", "michiko"],
+  "stack": "heroku-24",
+  "buildpacks": [{ "url": "heroku/nodejs" }],
+  "formation": {
+    "web": { "quantity": 1, "size": "basic" }
+  },
+  "env": {
+    "SESSION_ID": {
+      "description": "Your Michiko session ID. Get it from the pairing site (michikopair.vercel.app). Heroku wipes files on restart, so a session ID is required.",
+      "required": true
+    },
+    "BOT_NAME": {
+      "description": "Name your bot shows in menus.",
+      "value": "Michiko MD",
+      "required": false
+    },
+    "BOT_OWNER_NUMBER": {
+      "description": "Your WhatsApp number with country code, no + or spaces (example: 2348012345678).",
+      "required": true
+    },
+    "GEMINI_API_KEY": {
+      "description": "Optional. Free Google Gemini key for AI commands.",
+      "required": false
+    },
+    "GROQ_API_KEY": {
+      "description": "Optional. Free Groq key for AI commands.",
+      "required": false
+    },
+    "MICHIKO_GROQ_API_KEY": {
+      "description": "Optional. Groq key for the Michiko AI chat trigger.",
+      "required": false
+    },
+    "MICHIKO_MISTRAL_API_KEY": {
+      "description": "Optional. Mistral key for the Michiko AI chat trigger.",
+      "required": false
+    }
+  }
+}
